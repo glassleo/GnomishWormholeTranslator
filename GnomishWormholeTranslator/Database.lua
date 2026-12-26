@@ -189,4 +189,29 @@ addon.replacements = {
         text = "Undermine",
         iconAtlas = "TaxiNode_Continent_Neutral",
     },
+    [134978] = {
+        text = "Voidstorm",
+        iconAtlas = "TaxiNode_Continent_Neutral",
+    },
+    [134979] = {
+        text = "Harandar",
+        iconAtlas = "TaxiNode_Continent_Neutral",
+    },
+    [134980] = {
+        text = "Zul'Aman",
+        iconAtlas = "TaxiNode_Continent_Neutral",
+    },
+    [134981] = {
+        text = "Eversong Woods",
+        iconAtlas = "TaxiNode_Continent_Neutral",
+    },
+    [134982] = {
+        text = "Random Destination",
+        labelAtlas = "lootroll-toast-icon-need-up",
+        iconAtlas = "TaxiNode_Continent_Neutral",
+    },
+    [144000] = {
+        text = "The Coiled Isle",
+        iconAtlas = "TaxiNode_Continent_Neutral",
+    },
 }
