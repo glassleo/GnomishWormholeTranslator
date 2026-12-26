@@ -1,6 +1,7 @@
 ## Interface: 120107
 ## Title: Gnomish Wormhole Translator
 ## Notes: Replaces wormhole gossip labels in Dialogue UI.
+## IconTexture: 667398
 ## Version: @project-version@
 ## Dependencies: DialogueUI
 ## SavedVariables: GnomishWormholeTranslatorDB
