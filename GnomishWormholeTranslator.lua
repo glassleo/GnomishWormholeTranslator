@@ -24,7 +24,6 @@ else
     print("Gnomish Wormhole Translator: Dialogue UI gossip frame unavailable.")
 end
 SLASH_GNOMISHWORMHOLETRANSLATOR1 = "/gwt"
-SLASH_GNOMISHWORMHOLETRANSLATOR2 = "/duiwormholes"
 SlashCmdList.GNOMISHWORMHOLETRANSLATOR = function()
     local count = 0
     VisitOptions(DUIQuestFrame, function(button)
