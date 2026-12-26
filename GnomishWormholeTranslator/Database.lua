@@ -55,7 +55,7 @@ addon.replacements = {
         iconAtlas = "TaxiNode_Continent_Neutral",
     },
     [63907] = {
-        text = CreateAtlasMarkup("lootroll-toast-icon-need-up") .. " Random Destination",
+        text = CreateAtlasMarkup("lootroll-toast-icon-need-up", nil, nil, 0, -3) .. " Random Destination",
         iconAtlas = "TaxiNode_Continent_Neutral",
     },
 }
