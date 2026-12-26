@@ -14,17 +14,22 @@ function addon.GetSetting(key)
 end
 
 local function RegisterSettings()
-    local category = Settings.RegisterVerticalLayoutCategory("Gnomish Wormhole Translator")
+    local category, layout = Settings.RegisterVerticalLayoutCategory("Gnomish Wormhole Translator")
+    local function AddHeader(text)
+        layout:AddInitializer(CreateSettingsListSectionHeaderInitializer(text))
+    end
     local function AddCheckbox(key, name, tooltip)
         local setting = Settings.RegisterAddOnSetting(category, addonName .. "_" .. key, key,
             GnomishWormholeTranslatorDB, Settings.VarType.Boolean, name, defaults[key])
         Settings.CreateCheckbox(category, setting, tooltip)
     end
+    AddHeader("Reaves: Option Order")
     AddCheckbox("rearrangeReaves", "Rearrange Reaves gossip options",
         "List Wormhole Generator: Broken Isles first and Repair Mode second, followed by the other modes.")
+    AddHeader("Reaves: Options to Show")
     for _, optionID in ipairs(addon.reavesModes) do
         local name = addon.replacements[optionID].text
-        AddCheckbox("showReaves" .. optionID, "Show " .. name,
+        AddCheckbox("showReaves" .. optionID, name,
             "Show " .. name .. " when talking to Reaves. If every available mode is turned off, they are all shown.")
     end
     Settings.RegisterAddOnCategory(category)
