@@ -26,6 +26,26 @@ addon.replacements = {
         text = "Frostfire Ridge",
         iconAtlas = "TaxiNode_Continent_Neutral",
     },
+    [46325] = {
+        text = "Azsuna",
+        iconAtlas = "TaxiNode_Continent_Neutral",
+    },
+    [46326] = {
+        text = "Val'sharah",
+        iconAtlas = "TaxiNode_Continent_Neutral",
+    },
+    [46327] = {
+        text = "Highmountain",
+        iconAtlas = "TaxiNode_Continent_Neutral",
+    },
+    [46328] = {
+        text = "Stormheim",
+        iconAtlas = "TaxiNode_Continent_Neutral",
+    },
+    [46329] = {
+        text = "Suramar",
+        iconAtlas = "TaxiNode_Continent_Neutral",
+    },
     [63908] = {
         text = "Thaldraszus",
         iconAtlas = "TaxiNode_Continent_Neutral",
