@@ -32,23 +32,6 @@ Reaves' modes get shorter names and their own icons. You can also change the lis
 
 Dialogue UI's number keys follow the new order. Changes apply the next time you talk to Reaves.
 
-## Adding or changing a label
-
-If an option isn't translated, open its menu and type `/gwt debug`. This prints the ID and text of every visible option to the chat window. Then add the ID to `GnomishWormholeTranslator/Database.lua`:
-
-```lua
-[63911] = {
-    text = "The Waking Shores",
-    iconAtlas = "TaxiNode_Continent_Neutral",
-},
-```
-
-- `text` is the new label.
-- `iconAtlas` (optional) replaces the option's icon with a game texture atlas.
-- `labelAtlas` (optional) adds a second icon in front of the label, such as the dice.
-
-Type `/reload` to see the change.
-
 ## License
 
 [MIT](LICENSE)
