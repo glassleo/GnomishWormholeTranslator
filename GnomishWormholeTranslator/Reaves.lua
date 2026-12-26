@@ -113,9 +113,14 @@ function addon.ArrangeReavesOptions(frame)
     end
     RemoveFromGamepad(frame, hidden)
 
-    -- Shrink the scroll area. With gossip history the page keeps its own scroll range.
+    -- Shrink the page. With gossip history Dialogue UI has already set its own scroll range,
+    -- so only correct the height that the next page is positioned from.
     local newBottom = buttons[#wanted]:GetBottom()
-    if not hasHistory and oldBottom and newBottom and frame.contentHeight and frame.SetScrollRange then
-        frame:SetScrollRange(frame.contentHeight - (newBottom - oldBottom))
+    if not (oldBottom and newBottom and frame.contentHeight) then return end
+    local contentHeight = frame.contentHeight - (newBottom - oldBottom)
+    if hasHistory or not frame.SetScrollRange then
+        frame.contentHeight = contentHeight
+    else
+        frame:SetScrollRange(contentHeight)
     end
 end
