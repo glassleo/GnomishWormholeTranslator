@@ -1,8 +1,0 @@
-## Interface: 120200, 120107
-## Title: Dialogue UI: Wormholes
-## Notes: Custom labels for existing Dialogue UI gossip options.
-## Dependencies: DialogueUI
-## Version: 0.1.0
-
-Database.lua
-DialogueUI_Wormholes.lua
