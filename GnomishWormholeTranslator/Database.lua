@@ -26,6 +26,10 @@ addon.replacements = {
         text = "Frostfire Ridge",
         iconAtlas = "TaxiNode_Continent_Neutral",
     },
+    [44982] = {
+        text = "Repair Mode",
+        iconAtlas = "Repair",
+    },
     [44987] = {
         text = "Wormhole Generator: Broken Isles",
         iconAtlas = "TaxiNode_Continent_Neutral",
