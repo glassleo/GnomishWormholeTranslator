@@ -50,6 +50,10 @@ addon.replacements = {
         text = "Wormhole Generator: Broken Isles",
         iconAtlas = "TaxiNode_Continent_Neutral",
     },
+    [44988] = {
+        text = "Piloted Combat Mode",
+        iconAtlas = "mechagon-projects",
+    },
     [46325] = {
         text = "Azsuna",
         iconAtlas = "TaxiNode_Continent_Neutral",
