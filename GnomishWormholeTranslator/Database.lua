@@ -54,4 +54,8 @@ addon.replacements = {
         text = "Emerald Dream",
         iconAtlas = "TaxiNode_Continent_Neutral",
     },
+    [63907] = {
+        text = "Random Destination",
+        iconAtlas = "lootroll-rollicon-yourolled-need",
+    },
 }
