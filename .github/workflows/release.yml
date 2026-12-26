@@ -36,7 +36,8 @@ jobs:
         with:
           fetch-depth: 0
       - name: Check that the addon version matches the tag
-        run: grep -qx "## Version: $GITHUB_REF_NAME" GnomishWormholeTranslator/GnomishWormholeTranslator.toc
+        run: |
+          grep -qx "## Version: $GITHUB_REF_NAME" GnomishWormholeTranslator/GnomishWormholeTranslator.toc
       - uses: BigWigsMods/packager@01e8631a69c69d7654c788d152630d5fed9e3812 # v2
         env:
           CF_API_TOKEN: ${{ secrets.CF_API_KEY }}
