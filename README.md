@@ -1,6 +1,6 @@
 # Gnomish Wormhole Translator
 
-A World of Warcraft addon that makes engineering wormhole menus easier to read in [Dialogue UI](https://www.curseforge.com/wow/addons/dialogueui). Each option shows the name of its destination and a matching icon, and random destinations are marked with a dice.
+A World of Warcraft addon that makes engineering wormhole menus easier to read in [Dialogue UI](https://www.curseforge.com/wow/addons/dialogueui). Each option shows the name of its destination and a matching icon, and random destinations are more clearly marked.
 
 ## Requirements
 
