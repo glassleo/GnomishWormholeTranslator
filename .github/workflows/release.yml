@@ -1,0 +1,41 @@
+name: Package addon
+
+# Pushing a version tag such as 1.0.0 publishes to GitHub and CurseForge. Tags containing
+# "alpha" or "beta" are published as that release type. Running the workflow by hand only
+# builds the package, without publishing it.
+on:
+  push:
+    tags:
+      - "[0-9]*"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    if: github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+      - uses: BigWigsMods/packager@v2
+        with:
+          args: -d
+      - name: List package contents
+        run: unzip -l .release/*.zip
+
+  release:
+    if: github.event_name == 'push'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+      - uses: BigWigsMods/packager@v2
+        env:
+          CF_API_KEY: ${{ secrets.CF_API_KEY }}
+          GITHUB_OAUTH: ${{ secrets.GITHUB_TOKEN }}

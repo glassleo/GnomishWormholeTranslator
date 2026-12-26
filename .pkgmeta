@@ -1,0 +1,16 @@
+package-as: GnomishWormholeTranslator
+
+# The addon lives in a subfolder of the repository; move it to the top of the package.
+move-folders:
+  GnomishWormholeTranslator/GnomishWormholeTranslator: GnomishWormholeTranslator
+
+ignore:
+  - README.md
+  - CHANGELOG.md
+
+manual-changelog:
+  filename: CHANGELOG.md
+  markup-type: markdown
+
+required-dependencies:
+  - dialogueui
