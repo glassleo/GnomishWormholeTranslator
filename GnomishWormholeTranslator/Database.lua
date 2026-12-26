@@ -185,4 +185,8 @@ addon.replacements = {
         labelAtlas = "lootroll-toast-icon-need-up",
         iconAtlas = "TaxiNode_Continent_Neutral",
     },
+    [131563] = {
+        text = "Undermine",
+        iconAtlas = "TaxiNode_Continent_Neutral",
+    },
 }
