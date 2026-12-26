@@ -26,4 +26,32 @@ addon.replacements = {
         text = "Frostfire Ridge",
         iconAtlas = "TaxiNode_Continent_Neutral",
     },
+    [63908] = {
+        text = "Thaldraszus",
+        iconAtlas = "TaxiNode_Continent_Neutral",
+    },
+    [63909] = {
+        text = "The Azure Span",
+        iconAtlas = "TaxiNode_Continent_Neutral",
+    },
+    [63910] = {
+        text = "Ohn'ahran Plains",
+        iconAtlas = "TaxiNode_Continent_Neutral",
+    },
+    [63911] = {
+        text = "The Waking Shores",
+        iconAtlas = "TaxiNode_Continent_Neutral",
+    },
+    [108016] = {
+        text = "The Forbidden Reach",
+        iconAtlas = "TaxiNode_Continent_Neutral",
+    },
+    [109715] = {
+        text = "Zaralek Cavern",
+        iconAtlas = "TaxiNode_Continent_Neutral",
+    },
+    [114080] = {
+        text = "Emerald Dream",
+        iconAtlas = "TaxiNode_Continent_Neutral",
+    },
 }
