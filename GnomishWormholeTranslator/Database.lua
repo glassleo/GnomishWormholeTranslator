@@ -30,6 +30,22 @@ addon.replacements = {
         text = "Repair Mode",
         iconAtlas = "Repair",
     },
+    [44983] = {
+        text = "Failure Detection Mode",
+        iconAtlas = "mechagon-projects",
+    },
+    [44984] = {
+        text = "Fireworks Mode",
+        iconAtlas = "mechagon-projects",
+    },
+    [44985] = {
+        text = "Snack Distribution Mode",
+        iconAtlas = "mechagon-projects",
+    },
+    [44986] = {
+        text = "Bling Mode",
+        iconAtlas = "mechagon-projects",
+    },
     [44987] = {
         text = "Wormhole Generator: Broken Isles",
         iconAtlas = "TaxiNode_Continent_Neutral",
