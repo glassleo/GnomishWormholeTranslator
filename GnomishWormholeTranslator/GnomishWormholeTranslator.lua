@@ -14,9 +14,17 @@ local frame = DUIQuestFrame
 if frame and type(frame.HandleGossip) == "function" then
     hooksecurefunc(frame, "HandleGossip", function(self)
         VisitOptions(self, function(button)
-            local label = addon.replacements[button.gossipOptionID]
-            if type(label) == "string" then
-                button:SetButtonText(label)
+            local replacement = addon.replacements[button.gossipOptionID]
+            if type(replacement) == "string" then
+                button:SetButtonText(replacement)
+            elseif type(replacement) == "table" then
+                if type(replacement.text) == "string" then
+                    button:SetButtonText(replacement.text)
+                end
+                local icon = button.Icon
+                if replacement.iconAtlas and icon and icon.SetAtlas then
+                    icon:SetAtlas(replacement.iconAtlas)
+                end
             end
         end)
     end)
