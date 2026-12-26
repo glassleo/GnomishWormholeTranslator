@@ -3,6 +3,9 @@
 ## Notes: Replaces wormhole gossip labels in Dialogue UI.
 ## Version: 0.1.0
 ## Dependencies: DialogueUI
+## SavedVariables: GnomishWormholeTranslatorDB
 
 Database.lua
+Settings.lua
+Reaves.lua
 GnomishWormholeTranslator.lua
