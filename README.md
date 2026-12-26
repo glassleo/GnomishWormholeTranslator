@@ -11,17 +11,13 @@ The addon only changes Dialogue UI's window, not the default game dialogue. Labe
 
 ## Supported wormholes
 
-| Device | Destinations |
-| --- | --- |
-| Wormhole Generator: Northrend | Borean Tundra, Howling Fjord, Sholazar Basin, Icecrown, The Storm Peaks, Underground... |
-| Wormhole Centrifuge (Draenor) | Spires of Arak, Talador, Shadowmoon Valley, Nagrand, Gorgrond, Frostfire Ridge |
-| Reaves (Broken Isles) | Azsuna, Val'sharah, Highmountain, Stormheim, Suramar |
-| Wormhole Generator: Shadowlands | Oribos, Bastion, Maldraxxus, Ardenweald, Revendreth, The Maw, Korthia, Zereth Mortis |
-| Wyrmhole Generator: Dragon Isles | The Waking Shores, Ohn'ahran Plains, The Azure Span, Thaldraszus, The Forbidden Reach, Zaralek Cavern, Emerald Dream, Random Destination |
-| Wormhole Generator: Khaz Algar | Isle of Dorn, The Ringing Deeps, Hallowfall, Azj-Kahet, Undermine, Random Destination |
-| Wormhole Generator: Quel'Thalas | Eversong Woods, Zul'Aman, Harandar, Voidstorm, The Coiled Isle, Random Destination |
-
-The game only lists destinations that are available to your character. The Pandaria, Argus, Kul Tiras and Zandalar wormholes have no menu and always pick a random destination, so there is nothing to translate.
+- Wormhole Generator: Northrend
+- Wormhole Centrifuge (Draenor)
+- Reaves (Broken Isles)
+- Wormhole Generator: Shadowlands
+- Wyrmhole Generator: Dragon Isles
+- Wormhole Generator: Khaz Algar
+- Wormhole Generator: Quel'Thalas
 
 ## Reaves
 
