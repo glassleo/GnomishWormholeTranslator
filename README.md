@@ -29,7 +29,3 @@ Reaves' modes get shorter names and their own icons. You can also change the lis
 - **Options to Show** lets you hide the modes you don't use. If you hide every available mode, they are all shown.
 
 Dialogue UI's number keys follow the new order. Changes apply the next time you talk to Reaves.
-
-## License
-
-[MIT](LICENSE)
