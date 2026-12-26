@@ -32,11 +32,21 @@ else
     print("Gnomish Wormhole Translator: Dialogue UI gossip frame unavailable.")
 end
 SLASH_GNOMISHWORMHOLETRANSLATOR1 = "/gwt"
-SlashCmdList.GNOMISHWORMHOLETRANSLATOR = function()
+local function DebugGossipOptions()
     local count = 0
     VisitOptions(DUIQuestFrame, function(button)
         count = count + 1
-        print(button.gossipOptionID, button.Name and button.Name:GetText() or "")
+        local label = button.Name and button.Name:GetText() or ""
+        print("Gossip option ID:", button.gossipOptionID, label)
     end)
-    if count == 0 then print("Gnomish Wormhole Translator: No visible gossip options.") end
+    if count == 0 then
+        print("Gnomish Wormhole Translator: No visible gossip options.")
+    end
+end
+SlashCmdList.GNOMISHWORMHOLETRANSLATOR = function(command)
+    if command and command:lower() == "debug" then
+        DebugGossipOptions()
+        return
+    end
+    print("Gnomish Wormhole Translator: Use /gwt debug to print visible gossip option IDs.")
 end
