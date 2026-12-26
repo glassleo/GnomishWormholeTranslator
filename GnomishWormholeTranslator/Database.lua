@@ -75,38 +75,6 @@ addon.replacements = {
         text = "Suramar",
         iconAtlas = "TaxiNode_Continent_Neutral",
     },
-    [51934] = {
-        text = "Oribos",
-        iconAtlas = "TaxiNode_Continent_Neutral",
-    },
-    [51935] = {
-        text = "Bastion",
-        iconAtlas = "TaxiNode_Continent_Neutral",
-    },
-    [51936] = {
-        text = "Maldraxxus",
-        iconAtlas = "TaxiNode_Continent_Neutral",
-    },
-    [51937] = {
-        text = "Ardenweald",
-        iconAtlas = "TaxiNode_Continent_Neutral",
-    },
-    [51938] = {
-        text = "Revendreth",
-        iconAtlas = "TaxiNode_Continent_Neutral",
-    },
-    [51939] = {
-        text = "The Maw",
-        iconAtlas = "TaxiNode_Continent_Neutral",
-    },
-    [51941] = {
-        text = "Korthia",
-        iconAtlas = "TaxiNode_Continent_Neutral",
-    },
-    [51942] = {
-        text = "Zereth Mortis",
-        iconAtlas = "TaxiNode_Continent_Neutral",
-    },
     [63908] = {
         text = "Thaldraszus",
         iconAtlas = "TaxiNode_Continent_Neutral",
