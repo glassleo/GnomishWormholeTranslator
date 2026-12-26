@@ -12,12 +12,47 @@ local function VisitOptions(frame, callback)
     end
 end
 local atlasIcons = {}
+local labelIcons = {}
+local LABEL_ICON_GAP = 6
+-- Dialogue UI's Layout puts the label back at its normal position, so move it after each layout.
+local function MakeRoomForLabelIcon(button)
+    local labelIcon = labelIcons[button]
+    if not labelIcon:IsShown() then return end
+    local point, relativeTo, relativePoint, x, y = button.Name:GetPoint(1)
+    if point then
+        button.Name:SetPoint(point, relativeTo, relativePoint, x + labelIcon:GetWidth() + LABEL_ICON_GAP, y)
+    end
+end
+-- Sizes and centers the icon on the option's own icon, so it follows Dialogue UI's font size.
+-- Call this before SetButtonText, which triggers the layout.
+local function SetLabelIcon(button, atlas)
+    local labelIcon = labelIcons[button]
+    if not atlas then
+        if labelIcon then labelIcon:Hide() end
+        return
+    end
+    if not (button.Content and button.Icon and button.Layout) then return end
+    if not labelIcon then
+        labelIcon = button.Content:CreateTexture(nil, "OVERLAY")
+        labelIcons[button] = labelIcon
+        hooksecurefunc(button, "Layout", MakeRoomForLabelIcon)
+    end
+    local info = C_Texture.GetAtlasInfo(atlas)
+    local height = button.Icon:GetHeight()
+    local width = info and info.height > 0 and height * info.width / info.height or height
+    labelIcon:SetAtlas(atlas)
+    labelIcon:SetSize(width, height)
+    labelIcon:ClearAllPoints()
+    labelIcon:SetPoint("LEFT", button.Icon, "RIGHT", LABEL_ICON_GAP, 0)
+    labelIcon:Show()
+end
 local frame = DUIQuestFrame
 if frame and type(frame.HandleGossip) == "function" then
     hooksecurefunc(frame, "HandleGossip", function(self)
         addon.ArrangeReavesOptions(self)
         VisitOptions(self, function(button)
             local replacement = addon.replacements[button.gossipOptionID]
+            SetLabelIcon(button, type(replacement) == "table" and replacement.labelAtlas)
             if type(replacement) == "string" then
                 button:SetButtonText(replacement)
             elseif type(replacement) == "table" then
@@ -37,6 +72,7 @@ if frame and type(frame.HandleGossip) == "function" then
         hooksecurefunc(frame, "ReleaseAllObjects", function()
             for icon in pairs(atlasIcons) do icon:SetTexCoord(0, 1, 0, 1) end
             wipe(atlasIcons)
+            for _, labelIcon in pairs(labelIcons) do labelIcon:Hide() end
         end)
     end
 else

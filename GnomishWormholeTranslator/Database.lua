@@ -1,5 +1,6 @@
 local _, addon = ...
 -- Keys are Blizzard gossip option IDs; values are replacement labels.
+-- iconAtlas replaces the option's icon; labelAtlas adds a second icon in front of the label.
 addon.replacements = {
     -- [12345] = "Destination name",
     [42586] = {
@@ -103,7 +104,8 @@ addon.replacements = {
         iconAtlas = "TaxiNode_Continent_Neutral",
     },
     [63907] = {
-        text = CreateAtlasMarkup("lootroll-rollicon-yourolled-need", 16, 16, 0, -4) .. " Random Destination",
+        text = "Random Destination",
+        labelAtlas = "lootroll-toast-icon-need-up",
         iconAtlas = "TaxiNode_Continent_Neutral",
     },
 }
