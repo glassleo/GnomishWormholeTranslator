@@ -3,7 +3,7 @@
 ## Notes: Replaces wormhole gossip labels in Dialogue UI.
 ## IconTexture: 667398
 ## Group: DialogueUI
-## Version: @project-version@
+## Version: 1.0.1
 ## Dependencies: DialogueUI
 ## SavedVariables: GnomishWormholeTranslatorDB
 ## X-Curse-Project-ID: 1906099
