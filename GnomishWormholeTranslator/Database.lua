@@ -26,6 +26,10 @@ addon.replacements = {
         text = "Frostfire Ridge",
         iconAtlas = "TaxiNode_Continent_Neutral",
     },
+    [44987] = {
+        text = "Wormhole Generator: Broken Isles",
+        iconAtlas = "TaxiNode_Continent_Neutral",
+    },
     [46325] = {
         text = "Azsuna",
         iconAtlas = "TaxiNode_Continent_Neutral",
