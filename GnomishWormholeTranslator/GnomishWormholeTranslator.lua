@@ -49,7 +49,7 @@ end
 local frame = DUIQuestFrame
 if frame and type(frame.HandleGossip) == "function" then
     hooksecurefunc(frame, "HandleGossip", function(self)
-        addon.ArrangeReavesOptions(self)
+        addon.ArrangeOptions(self)
         VisitOptions(self, function(button)
             local replacement = addon.replacements[button.gossipOptionID]
             SetLabelIcon(button, type(replacement) == "table" and replacement.labelAtlas)

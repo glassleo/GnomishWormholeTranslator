@@ -19,9 +19,11 @@ The addon only changes Dialogue UI's window, not the default game dialogue. Labe
 - Wormhole Generator: Khaz Algar
 - Wormhole Generator: Quel'Thalas
 
+Random Destination is listed last by default. You can turn this off under **Options > AddOns > Gnomish Wormhole Translator**.
+
 ## Reaves
 
-Reaves' modes get shorter names and their own icons. You can also change the list under **Options > AddOns > Gnomish Wormhole Translator**:
+Reaves' modes get shorter names and their own icons. You can also change the list in the same settings:
 
 - **Rearrange Reaves gossip options** puts Wormhole Generator: Broken Isles first and Repair Mode second, followed by the other modes. This is on by default.
 - **Options to Show** lets you hide the modes you don't use. If you hide every available mode, they are all shown.

@@ -1,5 +1,6 @@
 local _, addon = ...
 -- Keys are Blizzard gossip option IDs; values are replacement labels.
+-- isRandom marks the option that can be placed last in the list.
 -- iconAtlas replaces the option's icon; labelAtlas adds a second icon in front of the label.
 addon.replacements = {
     -- [12345] = "Destination name",
@@ -161,6 +162,7 @@ addon.replacements = {
     },
     [63907] = {
         text = "Random Destination",
+        isRandom = true,
         labelAtlas = "lootroll-toast-icon-need-up",
         iconAtlas = "TaxiNode_Continent_Neutral",
     },
@@ -182,6 +184,7 @@ addon.replacements = {
     },
     [122362] = {
         text = "Random Destination",
+        isRandom = true,
         labelAtlas = "lootroll-toast-icon-need-up",
         iconAtlas = "TaxiNode_Continent_Neutral",
     },
@@ -207,6 +210,7 @@ addon.replacements = {
     },
     [134982] = {
         text = "Random Destination",
+        isRandom = true,
         labelAtlas = "lootroll-toast-icon-need-up",
         iconAtlas = "TaxiNode_Continent_Neutral",
     },

@@ -1,9 +1,22 @@
 local _, addon = ...
--- Hides and rearranges Reaves' modes after Dialogue UI has drawn its option list. Options are
+-- Hides and rearranges options after Dialogue UI has drawn its option list. Options are
 -- moved between the existing buttons, so number keys and gamepad order follow the new list.
 local isReavesMode = {}
 for _, optionID in ipairs(addon.reavesModes) do isReavesMode[optionID] = true end
-local rank = { [44987] = 1, [44982] = 2 }
+local reavesRank = { [44987] = 1, [44982] = 2 }
+local DEFAULT_RANK, LAST_RANK = 3, 4
+
+local function IsRandom(optionID)
+    local replacement = addon.replacements[optionID]
+    return type(replacement) == "table" and replacement.isRandom
+end
+
+local function GetRank(optionID)
+    if IsRandom(optionID) then
+        return addon.GetSetting("randomLast") and LAST_RANK or DEFAULT_RANK
+    end
+    return addon.GetSetting("rearrangeReaves") and reavesRank[optionID] or DEFAULT_RANK
+end
 
 -- Returns the buttons of the current page, or nil if the page isn't a plain list of options.
 local function GetCurrentButtons(frame)
@@ -25,7 +38,8 @@ local function GetCurrentButtons(frame)
     return buttons, hasHistory
 end
 
--- Pairs each button with its option data; nil if they don't match one to one.
+-- Pairs each button with its option data; nil if they don't match one to one or if the page
+-- has nothing to hide or rearrange.
 local function GetEntries(buttons)
     local dataByID, count = {}, 0
     for _, data in ipairs(C_GossipInfo.GetOptions() or {}) do
@@ -35,16 +49,16 @@ local function GetEntries(buttons)
         end
     end
     if count ~= #buttons then return end
-    local entries, hasReavesMode = {}, false
+    local entries, canArrange = {}, false
     for i, button in ipairs(buttons) do
         local id = button.gossipOptionID
         local data = dataByID[id]
         if not data then return end
         dataByID[id] = nil
-        hasReavesMode = hasReavesMode or isReavesMode[id]
+        canArrange = canArrange or isReavesMode[id] or IsRandom(id)
         entries[i] = { id = id, data = data, position = i }
     end
-    return hasReavesMode and entries
+    return canArrange and entries
 end
 
 local function GetWantedEntries(entries)
@@ -57,13 +71,11 @@ local function GetWantedEntries(entries)
     if #wanted == 0 then
         for i, entry in ipairs(entries) do wanted[i] = entry end
     end
-    if addon.GetSetting("rearrangeReaves") then
-        table.sort(wanted, function(a, b)
-            local rankA, rankB = rank[a.id] or 3, rank[b.id] or 3
-            if rankA ~= rankB then return rankA < rankB end
-            return a.position < b.position
-        end)
-    end
+    table.sort(wanted, function(a, b)
+        local rankA, rankB = GetRank(a.id), GetRank(b.id)
+        if rankA ~= rankB then return rankA < rankB end
+        return a.position < b.position
+    end)
     return wanted
 end
 
@@ -86,7 +98,7 @@ local function RemoveFromGamepad(frame, hidden)
     end
 end
 
-function addon.ArrangeReavesOptions(frame)
+function addon.ArrangeOptions(frame)
     local buttons, hasHistory = GetCurrentButtons(frame)
     if not buttons or #buttons == 0 then return end
     local entries = GetEntries(buttons)

@@ -2,7 +2,7 @@ local addonName, addon = ...
 -- Reaves' modes in the order they appear on the settings page. Names come from Database.lua.
 addon.reavesModes = { 44987, 44982, 44983, 44984, 44985, 44986, 44988 }
 
-local defaults = { rearrangeReaves = true }
+local defaults = { randomLast = true, rearrangeReaves = true }
 for _, optionID in ipairs(addon.reavesModes) do
     defaults["showReaves" .. optionID] = true
 end
@@ -23,6 +23,9 @@ local function RegisterSettings()
             GnomishWormholeTranslatorDB, Settings.VarType.Boolean, name, defaults[key])
         Settings.CreateCheckbox(category, setting, tooltip)
     end
+    AddHeader("Wormholes")
+    AddCheckbox("randomLast", "Place Random Destination last",
+        "List Random Destination after the other destinations in every wormhole menu that has it.")
     AddHeader("Reaves: Option Order")
     AddCheckbox("rearrangeReaves", "Rearrange Reaves gossip options",
         "List Wormhole Generator: Broken Isles first and Repair Mode second, followed by the other modes.")
