@@ -4,6 +4,7 @@
 ## Version: @project-version@
 ## Dependencies: DialogueUI
 ## SavedVariables: GnomishWormholeTranslatorDB
+## X-Curse-Project-ID: 1906099
 
 Database.lua
 Settings.lua
