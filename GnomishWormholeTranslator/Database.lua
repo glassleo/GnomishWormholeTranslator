@@ -56,6 +56,6 @@ addon.replacements = {
     },
     [63907] = {
         text = "Random Destination",
-        iconAtlas = "lootroll-rollicon-yourolled-need",
+        iconAtlas = "lootroll-toast-icon-need-up",
     },
 }
