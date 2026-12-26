@@ -32,12 +32,6 @@ Reaves' modes get shorter names and their own icons. You can also change the lis
 
 Dialogue UI's number keys follow the new order. Changes apply the next time you talk to Reaves.
 
-## Installation
-
-1. Install [Dialogue UI](https://www.curseforge.com/wow/addons/dialogueui).
-2. Download this repository and copy the inner `GnomishWormholeTranslator` folder (the one containing `GnomishWormholeTranslator.toc`) into `World of Warcraft/_retail_/Interface/AddOns`.
-3. Restart the game.
-
 ## Adding or changing a label
 
 If an option isn't translated, open its menu and type `/gwt debug`. This prints the ID and text of every visible option to the chat window. Then add the ID to `GnomishWormholeTranslator/Database.lua`:
