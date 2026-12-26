@@ -3,6 +3,30 @@ local _, addon = ...
 -- iconAtlas replaces the option's icon; labelAtlas adds a second icon in front of the label.
 addon.replacements = {
     -- [12345] = "Destination name",
+    [38054] = {
+        text = "Borean Tundra",
+        iconAtlas = "TaxiNode_Continent_Neutral",
+    },
+    [38055] = {
+        text = "Howling Fjord",
+        iconAtlas = "TaxiNode_Continent_Neutral",
+    },
+    [38056] = {
+        text = "Sholazar Basin",
+        iconAtlas = "TaxiNode_Continent_Neutral",
+    },
+    [38057] = {
+        text = "Icecrown",
+        iconAtlas = "TaxiNode_Continent_Neutral",
+    },
+    [38058] = {
+        text = "The Storm Peaks",
+        iconAtlas = "TaxiNode_Continent_Neutral",
+    },
+    [38059] = {
+        text = "Underground...",
+        iconAtlas = "TaxiNode_Continent_Neutral",
+    },
     [42586] = {
         text = "Spires of Arak",
         iconAtlas = "TaxiNode_Continent_Neutral",
@@ -136,6 +160,27 @@ addon.replacements = {
         iconAtlas = "TaxiNode_Continent_Neutral",
     },
     [63907] = {
+        text = "Random Destination",
+        labelAtlas = "lootroll-toast-icon-need-up",
+        iconAtlas = "TaxiNode_Continent_Neutral",
+    },
+    [122358] = {
+        text = "Azj-Kahet",
+        iconAtlas = "TaxiNode_Continent_Neutral",
+    },
+    [122359] = {
+        text = "Hallowfall",
+        iconAtlas = "TaxiNode_Continent_Neutral",
+    },
+    [122360] = {
+        text = "The Ringing Deeps",
+        iconAtlas = "TaxiNode_Continent_Neutral",
+    },
+    [122361] = {
+        text = "Isle of Dorn",
+        iconAtlas = "TaxiNode_Continent_Neutral",
+    },
+    [122362] = {
         text = "Random Destination",
         labelAtlas = "lootroll-toast-icon-need-up",
         iconAtlas = "TaxiNode_Continent_Neutral",
